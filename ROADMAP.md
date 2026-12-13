@@ -5,7 +5,7 @@
 ## Modules & Milestones
 
 - [x] `defs.vh`
-- [ ] `alu`
+- [x] `alu`
 - [ ] `regfile`
 - [ ] `imm_gen`
 - [ ] `imem`
