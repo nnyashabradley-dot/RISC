@@ -7,4 +7,4 @@
    - `alu_op` (4-bit): `0` ADD, `1` SUB, `2` AND, `3` OR, `4` XOR, `5` SRL, `6` SRA, `7` SLT, `8` SLTU, `9` SLL, `A` PASS_B.
    - `wb_sel` (2-bit): `00` ALU, `01` MEM, `10` PC+4.
 5. **Comment style**: Keep comments concise and hardware-focused. Never add ASCII headers, emojis, or tutorial prose.
-6. **Git safety**: Never run `git push` automatically. Only edit files and run `iverilog`/`vvp` tests.
+6. **Git workflow**: Only after a module's `iverilog`/`vvp` testbench passes and `ROADMAP.md` is checked off, stage only the new module in `src/`, its testbench in `tb/`, and `ROADMAP.md`, commit with a concise technical message (e.g., `add <module> and self-checking testbench`), and run `git push origin main`. Never commit or push if compilation or any testbench check fails—log the exact error in `ISSUES.md` and stop instead.
