@@ -7,7 +7,7 @@
 - [x] `defs.vh`
 - [x] `alu`
 - [x] `regfile`
-- [ ] `imm_gen`
+- [x] `imm_gen`
 - [ ] `imem`
 - [ ] `decoder`
 - [ ] `control`
