@@ -8,7 +8,7 @@
 - [x] `alu`
 - [x] `regfile`
 - [x] `imm_gen`
-- [ ] `imem`
+- [x] `imem`
 - [ ] `decoder`
 - [ ] `control`
 - [ ] `pc`
