@@ -9,7 +9,7 @@
 - [x] `regfile`
 - [x] `imm_gen`
 - [x] `imem`
-- [ ] `decoder`
+- [x] `decoder`
 - [ ] `control`
 - [ ] `pc`
 - [ ] `dmem`
