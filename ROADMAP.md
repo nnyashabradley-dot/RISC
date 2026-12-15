@@ -10,7 +10,7 @@
 - [x] `imm_gen`
 - [x] `imem`
 - [x] `decoder`
-- [ ] `control`
+- [x] `control`
 - [ ] `pc`
 - [ ] `dmem`
 - [ ] `branch_comp`
