@@ -11,7 +11,7 @@
 - [x] `imem`
 - [x] `decoder`
 - [x] `control`
-- [ ] `pc`
+- [x] `pc`
 - [ ] `dmem`
 - [ ] `branch_comp`
 - [ ] `top`
