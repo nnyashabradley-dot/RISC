@@ -16,4 +16,4 @@
 - [x] `branch_comp`
 - [x] `top`
 - [x] `directed_tests`
-- [ ] `docs`
+- [x] `docs`
