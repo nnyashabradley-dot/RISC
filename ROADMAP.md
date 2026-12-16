@@ -12,7 +12,7 @@
 - [x] `decoder`
 - [x] `control`
 - [x] `pc`
-- [ ] `dmem`
+- [x] `dmem`
 - [ ] `branch_comp`
 - [ ] `top`
 - [ ] `directed_tests`
