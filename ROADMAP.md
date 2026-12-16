@@ -13,7 +13,7 @@
 - [x] `control`
 - [x] `pc`
 - [x] `dmem`
-- [ ] `branch_comp`
+- [x] `branch_comp`
 - [ ] `top`
 - [ ] `directed_tests`
 - [ ] `docs`
