@@ -14,6 +14,6 @@
 - [x] `pc`
 - [x] `dmem`
 - [x] `branch_comp`
-- [ ] `top`
+- [x] `top`
 - [ ] `directed_tests`
 - [ ] `docs`
